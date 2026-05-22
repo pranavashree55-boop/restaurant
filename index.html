@@ -1,0 +1,453 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Crimson Bowl | Order From Home — Taste Beyond Limits</title>
+  <meta name="description" content="Crimson Bowl — Premium restaurant delivering hot, fresh, luxury meals to your doorstep. Order online with CB-2026. Taste Beyond Limits.">
+  <meta name="keywords" content="Crimson Bowl, order food online, premium restaurant, home delivery, luxury food">
+  <meta name="theme-color" content="#e63946">
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400;1,700&family=Inter:wght@300;400;500;600;700&family=Dancing+Script:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <!-- ========== FLOATING FOOD ICONS ========== -->
+  <div class="floating-foods" id="floatingFoods"></div>
+
+  <!-- ========== TOAST CONTAINER ========== -->
+  <div class="toast-container" id="toastContainer"></div>
+
+  <!-- ========== NAVBAR ========== -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <!-- Logo -->
+      <a href="#home" class="logo">
+        <div class="logo-icon">🔥</div>
+        <div class="logo-text">
+          <h1>Crimson Bowl</h1>
+          <span class="logo-code">CB-2026</span>
+        </div>
+      </a>
+
+      <!-- Nav Links -->
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home" class="active">Home</a></li>
+        <li><a href="#features">Why Us</a></li>
+        <li><a href="#menu">Menu</a></li>
+        <li><a href="#chef">Our Chef</a></li>
+        <li><a href="#reviews">Reviews</a></li>
+      </ul>
+
+      <!-- Nav Actions -->
+      <div class="nav-actions">
+        <button class="cart-btn" id="cartBtn" aria-label="Open cart">
+          🛒
+          <span class="cart-count" id="cartCount">0</span>
+        </button>
+        <button class="order-btn-nav" onclick="document.getElementById('menu').scrollIntoView({behavior:'smooth'})">
+          Order Now
+        </button>
+        <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ========== HERO SECTION ========== -->
+  <section class="hero" id="home">
+    <div class="hero-bg">
+      <div class="hero-grid-lines"></div>
+    </div>
+
+    <div class="hero-content">
+      <!-- Left: Text -->
+      <div class="hero-text">
+        <div class="hero-tag">
+          <span class="dot"></span>
+          CB-2026 | Taste Beyond Limits
+        </div>
+
+        <h2 class="hero-title">
+          <span class="line"><span>Hot… Fresh…</span></span>
+          <span class="line"><span>Delivered to</span></span>
+          <span class="line"><span>Your <span class="highlight">Doorstep</span></span></span>
+        </h2>
+
+        <p class="hero-description">
+          Experience the finest culinary creations from the comfort of your home. 
+          Premium ingredients, master chefs, and unforgettable flavors — all just one click away.
+        </p>
+
+        <div class="hero-buttons">
+          <a href="#menu" class="btn btn-primary">
+            <span>🍽️</span> Explore Menu
+          </a>
+          <a href="#chef" class="btn btn-outline">
+            <span>▶</span> Our Story
+          </a>
+        </div>
+
+        <div class="hero-stats">
+          <div class="stat">
+            <span class="stat-number">500+</span>
+            <span class="stat-label">Happy Customers</span>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat">
+            <span class="stat-number">50+</span>
+            <span class="stat-label">Dishes</span>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat">
+            <span class="stat-number">4.9⭐</span>
+            <span class="stat-label">Rating</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Right: Visual -->
+      <div class="hero-visual">
+        <div class="hero-plate">
+          <div class="plate-glow"></div>
+          <div class="plate-image-wrapper">
+            <img src="assets/hero-food.png" alt="Premium Crimson Bowl dish" 
+                 onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+            <div class="plate-emoji-fallback" style="display:none;">🍛</div>
+          </div>
+          <div class="orbit orbit-1"><span>🌶️</span></div>
+          <div class="orbit orbit-2"><span>🍅</span></div>
+          <div class="orbit orbit-3"><span>🧄</span></div>
+          <div class="orbit orbit-4"><span>🫚</span></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Scroll Indicator -->
+    <div class="scroll-indicator">
+      <span>Scroll Down</span>
+      <div class="scroll-arrow"></div>
+    </div>
+  </section>
+
+  <!-- ========== FEATURES SECTION ========== -->
+  <section class="features section-padding" id="features">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-badge">✨ Why Choose Us</span>
+        <h2 class="section-title">The <span class="text-gradient">Crimson</span> Experience</h2>
+        <p class="section-subtitle">Every detail crafted to deliver an extraordinary dining experience right to your doorstep</p>
+      </div>
+
+      <div class="features-grid">
+        <div class="feature-card reveal reveal-delay-1">
+          <div class="feature-icon">🔥</div>
+          <h3>Flame-Fresh Cooking</h3>
+          <p>Every dish is prepared fresh on order using premium ingredients and traditional flame-cooking techniques for authentic flavor.</p>
+        </div>
+        <div class="feature-card reveal reveal-delay-2">
+          <div class="feature-icon">⚡</div>
+          <h3>Lightning Delivery</h3>
+          <p>From our kitchen to your door in under 30 minutes. Hot, fresh, and perfectly packaged to preserve every flavor note.</p>
+        </div>
+        <div class="feature-card reveal reveal-delay-3">
+          <div class="feature-icon">👨‍🍳</div>
+          <h3>Master Chefs</h3>
+          <p>Our award-winning chefs bring 20+ years of culinary mastery, creating dishes that blend tradition with modern innovation.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== MENU SECTION ========== -->
+  <section class="menu-section section-padding" id="menu">
+    <div class="section-bg-accent"></div>
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-badge">🍽️ Our Menu</span>
+        <h2 class="section-title">Signature <span class="text-gradient">Dishes</span></h2>
+        <p class="section-subtitle">Handcrafted recipes that ignite your taste buds and leave you craving for more</p>
+      </div>
+
+      <!-- Category Tabs -->
+      <div class="menu-tabs reveal" id="menuTabs">
+        <button class="menu-tab active" data-category="all">All Items</button>
+        <button class="menu-tab" data-category="starters">🍢 Starters</button>
+        <button class="menu-tab" data-category="mains">🍛 Main Course</button>
+        <button class="menu-tab" data-category="desserts">🍰 Desserts</button>
+        <button class="menu-tab" data-category="drinks">🥤 Beverages</button>
+      </div>
+
+      <!-- Food Cards Grid -->
+      <div class="menu-grid" id="menuGrid">
+        <!-- Cards inserted by JavaScript -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== CHEF SECTION ========== -->
+  <section class="chef-section section-padding" id="chef">
+    <div class="container">
+      <div class="chef-content">
+        <!-- Chef Mascot -->
+        <div class="chef-visual reveal">
+          <div class="chef-mascot-wrapper">
+            <img src="assets/chef-mascot.png" alt="Crimson Bowl Chef Mascot" class="chef-mascot-img"
+                 onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+            <div class="chef-mascot-fallback" style="display:none;">👨‍🍳</div>
+            <div class="chef-glow"></div>
+            <span class="chef-sparkle"></span>
+            <span class="chef-sparkle"></span>
+            <span class="chef-sparkle"></span>
+            <span class="chef-sparkle"></span>
+          </div>
+        </div>
+
+        <!-- Chef Info -->
+        <div class="chef-info reveal">
+          <span class="section-badge">👨‍🍳 Meet Our Chef</span>
+          <h2>Crafted with <span class="text-gradient">Passion</span> & <span class="text-gold">Love</span></h2>
+          <p class="chef-name">— Chef Arjun Crimson</p>
+          <p>With over 20 years of culinary mastery across the finest kitchens in the world, Chef Arjun brings a unique fusion of traditional spices and modern plating techniques to every dish at Crimson Bowl.</p>
+          <p>"Every plate tells a story. At Crimson Bowl, we don't just cook food — we craft experiences that linger on your palate and in your heart."</p>
+
+          <div class="chef-badges">
+            <div class="chef-badge">
+              <span class="badge-icon">🏆</span>
+              <span>Award Winning</span>
+            </div>
+            <div class="chef-badge">
+              <span class="badge-icon">🌍</span>
+              <span>World Cuisine</span>
+            </div>
+            <div class="chef-badge">
+              <span class="badge-icon">⭐</span>
+              <span>5-Star Rated</span>
+            </div>
+            <div class="chef-badge">
+              <span class="badge-icon">🌿</span>
+              <span>Farm to Table</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== TESTIMONIALS ========== -->
+  <section class="testimonials section-padding" id="reviews">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-badge">💬 Reviews</span>
+        <h2 class="section-title">What Our <span class="text-gradient">Guests</span> Say</h2>
+        <p class="section-subtitle">Real stories from real food lovers who chose the Crimson experience</p>
+      </div>
+
+      <div class="testimonials-track reveal">
+        <!-- Testimonial 1 -->
+        <div class="testimonial-card">
+          <div class="testimonial-stars">⭐⭐⭐⭐⭐</div>
+          <p class="testimonial-text">"Absolutely phenomenal! The Midnight Biryani was out of this world. The spices, the tenderness, the aroma — everything was perfect. Crimson Bowl is now my go-to!"</p>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar">👩</div>
+            <div class="testimonial-author-info">
+              <h4>Priya Sharma</h4>
+              <span>Food Blogger • Regular Customer</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Testimonial 2 -->
+        <div class="testimonial-card">
+          <div class="testimonial-stars">⭐⭐⭐⭐⭐</div>
+          <p class="testimonial-text">"The delivery was blazing fast and the Crimson Butter Chicken had the richest, most authentic flavor I've ever tasted at home. The packaging was premium too!"</p>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar">👨</div>
+            <div class="testimonial-author-info">
+              <h4>Rahul Mehra</h4>
+              <span>Tech Lead • 50+ Orders</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Testimonial 3 -->
+        <div class="testimonial-card">
+          <div class="testimonial-stars">⭐⭐⭐⭐⭐</div>
+          <p class="testimonial-text">"I ordered for a family dinner and everyone was blown away. The Molten Lava Cake was the showstopper! Crimson Bowl truly delivers taste beyond limits."</p>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar">👩‍🦱</div>
+            <div class="testimonial-author-info">
+              <h4>Ananya Patel</h4>
+              <span>Interior Designer • Loyal Fan</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Testimonial 4 -->
+        <div class="testimonial-card">
+          <div class="testimonial-stars">⭐⭐⭐⭐⭐</div>
+          <p class="testimonial-text">"From the moment I opened the app to the first bite of Dragon Fire Wings — pure magic. The UI is gorgeous and the food matches the vibe. 10/10!"</p>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar">🧑</div>
+            <div class="testimonial-author-info">
+              <h4>Arjun Kapoor</h4>
+              <span>Student • Weekend Regular</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Testimonial 5 -->
+        <div class="testimonial-card">
+          <div class="testimonial-stars">⭐⭐⭐⭐⭐</div>
+          <p class="testimonial-text">"Best restaurant app experience I've had in India. The Inferno Paneer Tikka had the perfect char and spice level. Already recommended to all my friends!"</p>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar">👩‍💼</div>
+            <div class="testimonial-author-info">
+              <h4>Sneha Reddy</h4>
+              <span>Marketing Manager • New Customer</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== CTA SECTION ========== -->
+  <section class="cta-section" id="order">
+    <div class="cta-bg"></div>
+    <div class="container cta-content reveal">
+      <span class="section-badge">🔥 Limited Time</span>
+      <h2>Ready to <span class="text-gradient">Ignite</span> Your Taste Buds?</h2>
+      <p>Order now and get 20% off your first delivery. Use code <strong style="color: var(--red-light);">CRIMSON20</strong></p>
+      <div class="cta-buttons">
+        <a href="#menu" class="btn btn-primary">
+          <span>🍽️</span> Order Now
+        </a>
+        <a href="tel:+911234567890" class="btn btn-outline">
+          <span>📞</span> Call Us
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="footer" id="contact">
+    <div class="container">
+      <div class="footer-grid">
+        <!-- Brand -->
+        <div class="footer-brand">
+          <a href="#home" class="logo">
+            <div class="logo-icon">🔥</div>
+            <div class="logo-text">
+              <h1>Crimson Bowl</h1>
+              <span class="logo-code">CB-2026</span>
+            </div>
+          </a>
+          <p>Premium culinary experiences delivered to your doorstep. From flame-fresh cooking to lightning-fast delivery — taste the extraordinary.</p>
+          <div class="footer-socials">
+            <a href="#" class="social-link" aria-label="Instagram">📸</a>
+            <a href="#" class="social-link" aria-label="Twitter">🐦</a>
+            <a href="#" class="social-link" aria-label="Facebook">📘</a>
+            <a href="#" class="social-link" aria-label="YouTube">🎬</a>
+          </div>
+        </div>
+
+        <!-- Quick Links -->
+        <div class="footer-column">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#menu">Menu</a></li>
+            <li><a href="#chef">Our Chef</a></li>
+            <li><a href="#reviews">Reviews</a></li>
+            <li><a href="#order">Order Now</a></li>
+          </ul>
+        </div>
+
+        <!-- Contact -->
+        <div class="footer-column">
+          <h4>Contact Us</h4>
+          <ul>
+            <li><a href="tel:+911234567890">📞 +91 123-456-7890</a></li>
+            <li><a href="mailto:hello@crimsonbowl.com">✉️ hello@crimsonbowl.com</a></li>
+            <li><a href="#">📍 42, Spice Lane, Foodville</a></li>
+          </ul>
+        </div>
+
+        <!-- Hours -->
+        <div class="footer-column">
+          <h4>Hours</h4>
+          <ul>
+            <li><a href="#">Mon-Fri: 11AM - 11PM</a></li>
+            <li><a href="#">Saturday: 10AM - 12AM</a></li>
+            <li><a href="#">Sunday: 10AM - 10PM</a></li>
+            <li><a href="#" style="color: var(--red-light);">🔴 Now Open</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Footer Bottom -->
+      <div class="footer-bottom">
+        <p>© 2026 Crimson Bowl. All rights reserved. Made with ❤️ and 🔥</p>
+        <div class="footer-code">
+          🔥 CB-2026 | TASTE BEYOND LIMITS
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ========== CART SIDEBAR ========== -->
+  <div class="cart-overlay" id="cartOverlay"></div>
+  <aside class="cart-sidebar" id="cartSidebar">
+    <div class="cart-header">
+      <h3>🛒 Your Cart</h3>
+      <button class="cart-close" id="cartClose" aria-label="Close cart">✕</button>
+    </div>
+
+    <div class="cart-items" id="cartItems">
+      <!-- Cart items rendered by JS -->
+      <div class="cart-empty" id="cartEmpty">
+        <span class="cart-empty-icon">🛒</span>
+        <p>Your cart is empty</p>
+        <a href="#menu" class="btn btn-primary btn-sm" id="cartBrowseBtn">Browse Menu</a>
+      </div>
+    </div>
+
+    <div class="cart-footer" id="cartFooter" style="display:none;">
+      <div class="cart-totals">
+        <div class="cart-total-row">
+          <span>Subtotal</span>
+          <span id="cartSubtotal">₹0</span>
+        </div>
+        <div class="cart-total-row">
+          <span>Delivery Fee</span>
+          <span id="cartDelivery">₹49</span>
+        </div>
+        <div class="cart-total-row">
+          <span>Tax (5%)</span>
+          <span id="cartTax">₹0</span>
+        </div>
+        <div class="cart-total-row grand-total">
+          <span>Total</span>
+          <span id="cartTotal">₹0</span>
+        </div>
+      </div>
+      <button class="checkout-btn" id="checkoutBtn">
+        🔥 Proceed to Checkout
+      </button>
+    </div>
+  </aside>
+
+  <!-- ========== JAVASCRIPT ========== -->
+  <script src="js/app.js"></script>
+</body>
+</html>

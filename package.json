@@ -1,0 +1,14 @@
+{
+  "name": "crimson-bowl",
+  "version": "1.0.0",
+  "description": "Crimson Bowl — Premium Order From Home Restaurant | CB-2026",
+  "private": true,
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "vite": "^6.3.5"
+  }
+}
